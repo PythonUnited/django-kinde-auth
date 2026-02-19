@@ -1,0 +1,17 @@
+LICENSE
+README.md
+pyproject.toml
+django_kinde_auth/__init__.py
+django_kinde_auth/apps.py
+django_kinde_auth/conf.py
+django_kinde_auth/context_processors.py
+django_kinde_auth/django_sync.py
+django_kinde_auth/middleware.py
+django_kinde_auth/urls.py
+django_kinde_auth/views.py
+django_kinde_auth.egg-info/PKG-INFO
+django_kinde_auth.egg-info/SOURCES.txt
+django_kinde_auth.egg-info/dependency_links.txt
+django_kinde_auth.egg-info/requires.txt
+django_kinde_auth.egg-info/top_level.txt
+django_kinde_auth/templates/kinde_auth/callback_error.html

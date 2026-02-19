@@ -1,0 +1,6 @@
+Django>=4.2
+kinde-python-sdk<2,>=1.2.1
+
+[dev]
+build
+twine
